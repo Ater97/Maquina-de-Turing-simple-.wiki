@@ -3,5 +3,12 @@ Welcome to the Maquina-de-Turing-simple- wiki!
 Palindrome
 ![](https://github.com/Ater97/Maquina-de-Turing-simple-/blob/master/Diagrams/Palindromo.png)
 
+Copy
+
 Multiplication
 ![](https://github.com/Ater97/Maquina-de-Turing-simple-/blob/master/Diagrams/Mult.png)
+
+Addition
+![](https://github.com/Ater97/Maquina-de-Turing-simple-/blob/master/Diagrams/Add.png)
+
+Subtraction
