@@ -12,3 +12,4 @@ Addition
 ![](https://github.com/Ater97/Maquina-de-Turing-simple-/blob/master/Diagrams/Add.png)
 
 Subtraction
+![](https://github.com/Ater97/Maquina-de-Turing-simple-/blob/master/Diagrams/Sub.png)
